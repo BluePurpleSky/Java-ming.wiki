@@ -1,0 +1,1 @@
+Documentation rights reserved with **BluePurpleSky** editor
